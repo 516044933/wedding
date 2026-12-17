@@ -285,10 +285,10 @@ function update(){
     min = Math.floor((diffMarry % (1000 * 60 * 60)) / (1000 * 60));
     sec = Math.floor((diffMarry % (1000 * 60)) / 1000);
   }
-  document.getElementById("day").innerText = String(day).padStart(2,"0");
-  document.getElementById("hour").innerText = String(hour).padStart(2,"0");
-  document.getElementById("min").innerText = String(min).padStart(2,"0");
-  document.getElementById("sec").innerText = String(sec).padStart(2,"0");
+  document.getElementById("day").innerText = String(Math.abs(day)).padStart(2,"0");
+  document.getElementById("hour").innerText = String(Math.abs(hour)).padStart(2,"0");
+  document.getElementById("min").innerText = String(Math.abs(min)).padStart(2,"0");
+  document.getElementById("sec").innerText = String(Math.abs(sec)).padStart(2,"0");
 }
 update();
 setInterval(update, 1000);
