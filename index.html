@@ -259,7 +259,7 @@ body::before{
 
 <script>
 const weddingTime = new Date("2027-01-01 12:00:00").getTime();
-const marryTime = new Date("2026-12-24 11:30:00").getTime();
+const marryTime = new Date("2026-12-17 22:15:00").getTime();
 
 function update(){
   const now = Date.now();
@@ -276,7 +276,6 @@ function update(){
     min = Math.floor((diffWedding % (1000 * 60 * 60)) / (1000 * 60));
     sec = Math.floor((diffWedding % (1000 * 60)) / 1000);
   }else{
-    document.getElementById("mainTitle").innerText = "其实";
     document.getElementById("midText").innerText = "领证已经";
     document.getElementById("midDate").innerText = "";
 
